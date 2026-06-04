@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8b5ca3d1-27cf-4442-8f2d-ac1644247bc3" name="PaoloBorrelli@EPITMILW0006 2026-06-03 17:27:40" runUser="AzureAD\PaoloBorrelli" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-03T17:27:40.1737355+02:00" queuing="2026-06-03T17:27:40.1737367+02:00" start="2026-06-03T17:27:38.4309134+02:00" finish="2026-06-03T17:27:40.1856361+02:00" />
+  <TestSettings name="default" id="225d4fb4-4a02-43e3-b84e-5bb5e9953435">
+    <Deployment runDeploymentRoot="PaoloBorrelli_EPITMILW0006_2026-06-03_17_27_40" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="26ec8935-a6ee-4765-aa2c-e2c9f69a95db" testId="28714442-68f7-8f61-50a2-a3f6a5883654" testName="TestProject1.AppSettingsDevelopmentValidationTests.Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel(rawValue: &quot;-1&quot;)" computerName="EPITMILW0006" duration="00:00:00.0003459" startTime="2026-06-03T17:27:39.9198345+02:00" endTime="2026-06-03T17:27:39.9198347+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26ec8935-a6ee-4765-aa2c-e2c9f69a95db" />
+    <UnitTestResult executionId="30127c96-d2e7-434b-9f53-fbe01f15097e" testId="0bee7b5b-f1fc-c48b-f125-4cd1c8013386" testName="success_valid_with_additional_category_zero_value_fails" computerName="EPITMILW0006" duration="00:00:00.0003267" startTime="2026-06-03T17:27:39.9209220+02:00" endTime="2026-06-03T17:27:39.9209225+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30127c96-d2e7-434b-9f53-fbe01f15097e" />
+    <UnitTestResult executionId="dfd625bc-ada5-4c3e-b7f2-5d9ed4372781" testId="fb248841-2e18-e85b-28df-b201f70f2f2d" testName="TestProject1.AppSettingsDevelopmentValidationTests.Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel(rawValue: &quot;0&quot;)" computerName="EPITMILW0006" duration="00:00:00.0003021" startTime="2026-06-03T17:27:39.9208175+02:00" endTime="2026-06-03T17:27:39.9208186+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dfd625bc-ada5-4c3e-b7f2-5d9ed4372781" />
+    <UnitTestResult executionId="d62c0e9f-83d1-412e-b152-ed63c2d4d9d0" testId="37d24c1d-99a2-5388-7bee-d7e3593dc55d" testName="success_valid_with_additional_category_negative_value_fails" computerName="EPITMILW0006" duration="00:00:00.0164758" startTime="2026-06-03T17:27:39.9153772+02:00" endTime="2026-06-03T17:27:39.9154020+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d62c0e9f-83d1-412e-b152-ed63c2d4d9d0" />
+    <UnitTestResult executionId="5685df52-cb17-4355-94e2-413a9650ce34" testId="4fec9b71-0c93-4be5-bbf2-82c871d04a0b" testName="success_valid_with_additional_category" computerName="EPITMILW0006" duration="00:00:00.0008317" startTime="2026-06-03T17:27:39.9210308+02:00" endTime="2026-06-03T17:27:39.9210309+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5685df52-cb17-4355-94e2-413a9650ce34" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="TestProject1.AppSettingsDevelopmentValidationTests.Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel(rawValue: &quot;0&quot;)" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject1\bin\debug\net8.0\testproject1.dll" id="fb248841-2e18-e85b-28df-b201f70f2f2d">
+      <Execution id="dfd625bc-ada5-4c3e-b7f2-5d9ed4372781" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject1\bin\Debug\net8.0\TestProject1.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TestProject1.AppSettingsDevelopmentValidationTests" name="Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel" />
+    </UnitTest>
+    <UnitTest name="success_valid_with_additional_category" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject1\bin\debug\net8.0\testproject1.dll" id="4fec9b71-0c93-4be5-bbf2-82c871d04a0b">
+      <Execution id="5685df52-cb17-4355-94e2-413a9650ce34" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject1\bin\Debug\net8.0\TestProject1.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TestProject1.AppSettingsDevelopmentValidationTests" name="Success_ValidWithAdditionalCategory_ReturnsValid" />
+    </UnitTest>
+    <UnitTest name="success_valid_with_additional_category_negative_value_fails" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject1\bin\debug\net8.0\testproject1.dll" id="37d24c1d-99a2-5388-7bee-d7e3593dc55d">
+      <Execution id="d62c0e9f-83d1-412e-b152-ed63c2d4d9d0" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject1\bin\Debug\net8.0\TestProject1.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TestProject1.AppSettingsDevelopmentValidationTests" name="Failure_AdditionalCategoryWithNegativeNumber_ReturnsInvalidType" />
+    </UnitTest>
+    <UnitTest name="success_valid_with_additional_category_zero_value_fails" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject1\bin\debug\net8.0\testproject1.dll" id="0bee7b5b-f1fc-c48b-f125-4cd1c8013386">
+      <Execution id="30127c96-d2e7-434b-9f53-fbe01f15097e" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject1\bin\Debug\net8.0\TestProject1.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TestProject1.AppSettingsDevelopmentValidationTests" name="Failure_AdditionalCategoryWithZeroNumber_ReturnsInvalidType" />
+    </UnitTest>
+    <UnitTest name="TestProject1.AppSettingsDevelopmentValidationTests.Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel(rawValue: &quot;-1&quot;)" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject1\bin\debug\net8.0\testproject1.dll" id="28714442-68f7-8f61-50a2-a3f6a5883654">
+      <Execution id="26ec8935-a6ee-4765-aa2c-e2c9f69a95db" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject1\bin\Debug\net8.0\TestProject1.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TestProject1.AppSettingsDevelopmentValidationTests" name="Edge_AdditionalCategoryNumericStrings_ReturnInvalidLogLevel" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="28714442-68f7-8f61-50a2-a3f6a5883654" executionId="26ec8935-a6ee-4765-aa2c-e2c9f69a95db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0bee7b5b-f1fc-c48b-f125-4cd1c8013386" executionId="30127c96-d2e7-434b-9f53-fbe01f15097e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb248841-2e18-e85b-28df-b201f70f2f2d" executionId="dfd625bc-ada5-4c3e-b7f2-5d9ed4372781" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="37d24c1d-99a2-5388-7bee-d7e3593dc55d" executionId="d62c0e9f-83d1-412e-b152-ed63c2d4d9d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4fec9b71-0c93-4be5-bbf2-82c871d04a0b" executionId="5685df52-cb17-4355-94e2-413a9650ce34" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="5" executed="5" passed="5" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.27)&#xD;
+[xUnit.net 00:00:00.16]   Discovering: TestProject1&#xD;
+[xUnit.net 00:00:00.25]   Discovered:  TestProject1&#xD;
+[xUnit.net 00:00:00.25]   Starting:    TestProject1&#xD;
+[xUnit.net 00:00:00.53]   Finished:    TestProject1&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

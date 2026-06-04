@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="2bf7f698-f007-442f-82a9-f973fec43c94" name="PaoloBorrelli@EPITMILW0006 2026-06-03 17:27:40" runUser="AzureAD\PaoloBorrelli" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-03T17:27:40.1170367+02:00" queuing="2026-06-03T17:27:40.1170372+02:00" start="2026-06-03T17:27:38.4149092+02:00" finish="2026-06-03T17:27:40.1288646+02:00" />
+  <TestSettings name="default" id="2471d423-0d5b-4069-a848-da98d23dab78">
+    <Deployment runDeploymentRoot="PaoloBorrelli_EPITMILW0006_2026-06-03_17_27_40" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="f362d04f-3b9f-44ea-ab5a-71a5976f4eb4" testId="02a5a449-1b92-72f6-378e-6d06342c7033" testName="Test1" computerName="EPITMILW0006" duration="00:00:00.0484030" startTime="2026-06-03T17:27:39.7107736+02:00" endTime="2026-06-03T17:27:39.7590807+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f362d04f-3b9f-44ea-ab5a-71a5976f4eb4" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Test1" storage="c:\users\paolo_borrelli\onedrive - epam\project\epam\ai\github_repo_ai_training\ai_training\testproject2\bin\debug\net8.0\testproject2.dll" id="02a5a449-1b92-72f6-378e-6d06342c7033">
+      <Execution id="f362d04f-3b9f-44ea-ab5a-71a5976f4eb4" />
+      <TestMethod codeBase="C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject2\bin\Debug\net8.0\TestProject2.dll" adapterTypeName="executor://nunit3testexecutor/" className="TestProject2.Tests" name="Test1" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="02a5a449-1b92-72f6-378e-6d06342c7033" executionId="f362d04f-3b9f-44ea-ab5a-71a5976f4eb4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.5.0.0: Test execution started&#xD;
+Running all tests in C:\Users\Paolo_Borrelli\OneDrive - EPAM\PROJECT\EPAM\AI\GitHub_Repo_AI_Training\AI_training\TestProject2\bin\Debug\net8.0\TestProject2.dll&#xD;
+   NUnit3TestExecutor discovered 1 of 1 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+NUnit Adapter 4.5.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

@@ -1,0 +1,159 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\TestProject2\\TestProject2.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\TestProject2\\TestProject2.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\TestProject2\\TestProject2.csproj",
+        "projectName": "TestProject2",
+        "projectPath": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\TestProject2\\TestProject2.csproj",
+        "packagesPath": "C:\\Users\\Paolo_Borrelli\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\TestProject2\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Paolo_Borrelli\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\WebApplication1.csproj": {
+                "projectPath": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\WebApplication1.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.14.0, )"
+            },
+            "NUnit.Analyzers": {
+              "target": "Package",
+              "version": "[3.9.0, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.5.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\WebApplication1.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\WebApplication1.csproj",
+        "projectName": "WebApplication1",
+        "projectPath": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\WebApplication1.csproj",
+        "packagesPath": "C:\\Users\\Paolo_Borrelli\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Paolo_Borrelli\\OneDrive - EPAM\\PROJECT\\EPAM\\AI\\GitHub_Repo_AI_Training\\AI_training\\WebApplication1\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Paolo_Borrelli\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
